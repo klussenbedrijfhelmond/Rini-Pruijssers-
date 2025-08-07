@@ -1,0 +1,121 @@
+<!DOCTYPE html><html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Klussenbedrijf Helmond</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f4f4f4; }
+        header { background: #2c3e50; color: white; padding: 20px; text-align: center; }
+        nav { background: #34495e; color: white; text-align: center; padding: 10px; }
+        section { padding: 20px; }
+        .form-group { margin-bottom: 15px; }
+        label { display: block; margin-bottom: 5px; }
+        input, textarea { width: 100%; padding: 10px; box-sizing: border-box; }
+        button { background: #27ae60; color: white; padding: 10px 20px; border: none; cursor: pointer; }
+        footer { background: #2c3e50; color: white; text-align: center; padding: 10px; margin-top: 20px; }
+        .whatsapp-banner { background: #25D366; color: white; padding: 15px; text-align: center; font-size: 18px; position: sticky; top: 0; z-index: 999; }
+        .gallery img { max-width: 100%; height: auto; margin-bottom: 10px; }
+    </style>
+</head>
+<body>
+    <div class="whatsapp-banner">
+        📞 Neem direct contact op via <a href="https://wa.me/31621920406" style="color:white; font-weight:bold;">WhatsApp</a>
+    </div>
+    <header>
+        <h1>Klussenbedrijf Helmond</h1>
+        <p>Voor al uw kluswerk in en om het huis</p>
+        <p>📞 06 21920406 | ✉️ klussenbedrijfhelmond@gmail.com</p>
+    </header><section>
+    <h2>Maak een Afspraak</h2>
+    <form action="https://formsubmit.co/klussenbedrijfhelmond@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="Nieuwe afspraak aanvraag">
+        <div class="form-group">
+            <label>Naam</label>
+            <input type="text" name="naam" required>
+        </div>
+        <div class="form-group">
+            <label>Adres</label>
+            <input type="text" name="adres" required>
+        </div>
+        <div class="form-group">
+            <label>Postcode</label>
+            <input type="text" name="postcode" required>
+        </div>
+        <div class="form-group">
+            <label>Woonplaats</label>
+            <input type="text" name="woonplaats" required>
+        </div>
+        <div class="form-group">
+            <label>E-mailadres</label>
+            <input type="email" name="email" required>
+        </div>
+        <div class="form-group">
+            <label>Welke klus wilt u laten uitvoeren?</label>
+            <textarea name="klusverzoek" required></textarea>
+        </div>
+        <div class="form-group">
+            <label>Gewenste afspraakdatum en tijd</label>
+            <input type="datetime-local" name="afspraak" required>
+        </div>
+        <button type="submit">Verstuur Afspraakverzoek</button>
+    </form>
+</section>
+
+<section>
+    <h2>Inspiratie van Vorige Klussen</h2>
+    <p>Bekijk hier een aantal voorbeelden van eerder uitgevoerde klussen.</p>
+    <div class="gallery">
+        <!-- Voorbeeldafbeeldingen -->
+        <img src="https://via.placeholder.com/600x400?text=Klus+1" alt="Klus 1">
+        <img src="https://via.placeholder.com/600x400?text=Klus+2" alt="Klus 2">
+    </div>
+    <h3>Upload je eigen klusfoto's</h3>
+    <form action="https://formsubmit.co/klussenbedrijfhelmond@gmail.com" method="POST" enctype="multipart/form-data">
+        <input type="hidden" name="_subject" value="Nieuwe klusfoto geupload">
+        <input type="file" name="photo" accept="image/*" required>
+        <button type="submit">Upload Foto</button>
+    </form>
+</section>
+
+<section>
+    <h2>Contactformulier</h2>
+    <form action="https://formsubmit.co/klussenbedrijfhelmond@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="Nieuw contactbericht">
+        <div class="form-group">
+            <label>Voornaam</label>
+            <input type="text" name="voornaam" required>
+        </div>
+        <div class="form-group">
+            <label>Achternaam</label>
+            <input type="text" name="achternaam" required>
+        </div>
+        <div class="form-group">
+            <label>Adres</label>
+            <input type="text" name="adres" required>
+        </div>
+        <div class="form-group">
+            <label>Postcode</label>
+            <input type="text" name="postcode" required>
+        </div>
+        <div class="form-group">
+            <label>Woonplaats</label>
+            <input type="text" name="woonplaats" required>
+        </div>
+        <div class="form-group">
+            <label>E-mailadres</label>
+            <input type="email" name="email" required>
+        </div>
+        <div class="form-group">
+            <label>Uw Vraag</label>
+            <textarea name="vraag" required></textarea>
+        </div>
+        <button type="submit">Verstuur Bericht</button>
+    </form>
+</section>
+
+<footer>
+    <p>&copy; 2025 Klussenbedrijf Helmond</p>
+</footer>
+
+</body>
+</html>
